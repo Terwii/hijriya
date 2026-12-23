@@ -1,0 +1,5 @@
+:root{color-scheme:light dark;--ink:#0b1e47;--bg:#fff;--link:#1f4fa8}
+@media(prefers-color-scheme:dark){:root{--ink:#e8edf8;--bg:#0a0f1c;--link:#86b0ff}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,system-ui,sans-serif}
+main{max-width:38rem;margin:0 auto;padding:3rem 1.25rem}
+h1{font-family:ui-serif,Georgia,serif;line-height:1.2}a{color:var(--link)}[lang=ar]{margin-top:4rem}
